@@ -2,7 +2,6 @@
 
 ## Getting Started
 
-Visit the project page [here](http://iiitkottayam.gitlab.io/attendance/).
 
 ## Written Using
 
